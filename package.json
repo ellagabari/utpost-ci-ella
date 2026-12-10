@@ -16,7 +16,8 @@
     "lint": "npm run lint --workspace=client",
     "format:check": "npm run format:check --workspace=client",
     "test": "npm run test --workspace=client",
-    "build": "npm run build --workspace=client"
+    "build": "npm run build --workspace=client",
+    "test:run": "vitest run --passWithNoTests"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
