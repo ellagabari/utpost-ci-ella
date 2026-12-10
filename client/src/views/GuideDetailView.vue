@@ -6,7 +6,7 @@ import { get } from '../api.js'
 const route = useRoute()
 const guide = ref(null)
 const error = ref(null)
-
+const unused = 1
 const load = async (slug) => {
   guide.value = null
   error.value = null
