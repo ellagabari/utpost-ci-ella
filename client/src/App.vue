@@ -1,6 +1,5 @@
 <script setup>
 import { RouterLink, RouterView } from 'vue-router'
-import {fakeImport} from 'fake-file.js'
 </script>
 
 <template>
